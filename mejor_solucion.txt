@@ -1,0 +1,5 @@
+Mejores hiperparámetros encontrados con GA:
+max_depth = 14
+min_samples_split = 10
+min_samples_leaf = 5
+Best CV Accuracy = 0.9420
